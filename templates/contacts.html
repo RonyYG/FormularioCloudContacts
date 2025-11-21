@@ -1,0 +1,23 @@
+<table class="w-full table-auto border-collapse border border-gray-300">
+    <thead>
+        <tr class="bg-gray-200">
+            <th class="border p-2">ID</th>
+            <th class="border p-2">Nombre</th>
+            <th class="border p-2">Correo</th>
+            <th class="border p-2">Teléfono</th>
+            <th class="border p-2">Fecha de Registro</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for c in contactos %}
+        <tr>
+            <td class="border p-2">{{ c.id }}</td>
+            <td class="border p-2">{{ c.name }}</td>
+            <td class="border p-2">{{ c.email }}</td>
+            <td class="border p-2">{{ c.phone }}</td>
+            <td class="border p-2">{{ c.created_at }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
